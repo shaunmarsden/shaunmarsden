@@ -8,6 +8,7 @@ You don't need to code or install anything to try these. Pick the job you want h
 
 | What you need | Start here |
 | --- | --- |
+| Download a free AI skill | [Nine business skills with worked examples](https://shaunmarsden.github.io/practical-ai-business-skills/) |
 | Help with a sales task | [Pick a sales job and copy the prompt](https://github.com/shaunmarsden/practical-ai-sales-workflows/tree/main/recipes) |
 | Help getting started with AI at work | [Try one ordinary task with your approved AI tool](https://github.com/shaunmarsden/practical-ai-adoption/blob/main/guides/you-have-been-given-ai-at-work.md) |
 | A tool for another everyday job | [Find a tool for meeting notes, lists, decisions and more](https://github.com/shaunmarsden/sibling-projects) |
